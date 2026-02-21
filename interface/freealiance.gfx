@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_freealiance"
+		texturefile = "gfx/interface/ideas/idea_freealiance.dds"
+	}
+}

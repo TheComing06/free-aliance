@@ -1,0 +1,47 @@
+add_namespace = freealiance
+
+country_event = {
+	id = freealiance.1
+	title = freealiance.1.t
+	desc = freealiance.1.d
+	
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = no
+		AND = {
+			date < 1936.02.02
+		}
+	}
+	
+	option = { 
+		name = freealiance.1.a
+		ai_chance = { factor = 100 }
+		add_ideas = {
+			freealiance_idea
+		}
+	}
+}
+
+country_event = {
+	id = freealiance.2
+	title = freealiance.2.t
+	desc = freealiance.2.d
+	
+	fire_only_once = no
+	
+	trigger = {
+		is_ai = yes
+		AND = {
+			date < 1936.02.02
+		}
+	}
+	
+	option = { 
+		name = freealiance.2.a
+		ai_chance = { factor = 100 }
+		add_ideas = {
+			freealiance_idea
+		}
+	}
+}
